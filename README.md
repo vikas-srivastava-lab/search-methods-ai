@@ -34,3 +34,12 @@ Use file names without spaces where possible.
 
 Tip: after changing `assets/style.css` or `assets/graph.js`, bump the `?v=` number
 in the `<link>`/`<script>` tags so browsers load the new version.
+
+## Adding a competition problem
+
+In `competition/index.html`, add a line to the problem list:
+
+    <li>Problem name <span>Company</span></li>
+
+and upload the updated problem-statements PDF (same file name) to
+`lectures/01-connected/slides/`, or add another link in the same section.
