@@ -5,16 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Placement Questions Challenge · Search Methods in AI</title>
 <meta name="description" content="Solve four search problems asked in placement interviews. 1–25 January 2027. Prizes of ₹2,000, ₹1,500 and ₹1,000.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-<div class="wrap">
-  <header>
+<header>
+  <canvas id="graph" aria-hidden="true"></canvas>
+  <div class="wrap">
     <a class="crumb" href="../">← Search Methods in AI</a>
     <div><span class="badge">1 – 25 January 2027</span></div>
     <h1>Placement Questions Challenge</h1>
     <p class="lead">Four search problems drawn from real placement interviews. Solve them, submit your answers before the deadline, and compete for the top three places.</p>
-  </header>
+  </div>
+</header>
+<div class="wrap">
 
   <main>
     <section>
@@ -38,10 +43,10 @@
     <section>
       <h2>The problems</h2>
       <ol class="plain">
-        <li>The water jug problem <span>· Qualcomm</span></li>
-        <li>Minimum knight moves <span>· Amazon / Goldman Sachs</span></li>
-        <li>Shortest path with obstacle eliminations <span>· Meta</span></li>
-        <li>Design a navigation application <span>· Salesforce</span></li>
+        <li>The water jug problem <span>Qualcomm</span></li>
+        <li>Minimum knight moves <span>Amazon / Goldman Sachs</span></li>
+        <li>Shortest path with obstacle eliminations <span>Meta</span></li>
+        <li>Design a navigation application <span>Salesforce</span></li>
       </ol>
       <div class="items" style="margin-top:18px">
         <a class="item" href="../lectures/01-connected/slides/Lecture_01_Placement_Questions.pdf" target="_blank" rel="noopener"><span>Problem statements</span><span class="k">PDF</span></a>
@@ -77,10 +82,11 @@
     </section>
     -->
 
-    <p class="note" style="margin-top:20px">Questions? Write to <a href="mailto:vsv@nitw.ac.in" style="border-bottom:1px solid var(--line)">vsv@nitw.ac.in</a></p>
+    <p class="note" style="margin-top:20px">Questions? Write to <a href="mailto:vsv@nitw.ac.in">vsv@nitw.ac.in</a></p>
   </main>
 
   <footer>Search Methods in AI · NIT Warangal</footer>
 </div>
+<script src="../assets/graph.js"></script>
 </body>
 </html>
