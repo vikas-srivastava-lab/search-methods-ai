@@ -91,7 +91,8 @@ footer{margin-top:48px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 .prize:nth-child(2){background:linear-gradient(135deg,#f1f5f9,#94a3b8)}
 .prize:nth-child(3){background:linear-gradient(135deg,#fed7aa,#c2410c);color:#2a0f00}
 .prize .r{font-size:13px;font-weight:600;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
-.prize .a{font-size:34px;font-weight:700;letter-spacing:-.02em;margin-top:6px}
+.prize .h{font-size:14px;font-weight:600;opacity:.8;margin-top:10px}
+.prize .a{font-size:34px;font-weight:700;letter-spacing:-.02em;margin-top:0}
 .prize:nth-child(1) .r::before{content:"🥇 "} .prize:nth-child(2) .r::before{content:"🥈 "} .prize:nth-child(3) .r::before{content:"🥉 "}
 
 .dates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0}
