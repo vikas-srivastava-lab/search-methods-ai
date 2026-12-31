@@ -43,3 +43,7 @@ In `competition/index.html`, add a line to the problem list:
 
 and upload the updated problem-statements PDF (same file name) to
 `lectures/01-connected/slides/`, or add another link in the same section.
+
+Then open the submission Google Form ("Placement Questions Challenge – Submission"
+in Google Drive), duplicate the last "Problem N" file-upload question and rename it.
+Google creates a matching folder for that problem's uploads automatically.
