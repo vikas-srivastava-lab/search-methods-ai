@@ -31,3 +31,6 @@ Each lecture has its own page at `lectures/<folder>/index.html`.
 5. Commit. The site updates within a minute or two.
 
 Use file names without spaces where possible.
+
+Tip: after changing `assets/style.css` or `assets/graph.js`, bump the `?v=` number
+in the `<link>`/`<script>` tags so browsers load the new version.
